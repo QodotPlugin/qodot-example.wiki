@@ -1,5 +1,3 @@
-# Trenchbroom Theory
-
 A collection of observations on mapping techniques, and tips for best-practices, workflow and efficiency.
 
 ## CSG Subtract vs Brush and Clip tools
